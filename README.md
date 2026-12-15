@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&height=50&lines=Building+Ideas+Into+Digital+Products;Laravel+%26+Full-Stack+Web+Development;Computer+Vision+%26+Machine+Learning;Learning+Something+New+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&height=50&lines=Building+Ideas+Into+Digital+Products;Laravel+%26+Full-Stack+Web+Development;Computer+Vision+%26+Machine+Learning;IoT+%26+Smart+System+Integration" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -28,10 +28,10 @@
 
 I'm **Muhamad Ifan Fahrian**, an Informatics Engineering / Computer Science student at **Universitas Muhammadiyah Sukabumi (UMMI), Indonesia**.
 
-I enjoy turning ideas into practical digital solutions through software engineering and applied artificial intelligence. My core interests include backend development, modern web applications, database design, computer vision, and machine learning.
+I enjoy turning ideas into practical digital solutions through software engineering, IoT integration, and applied artificial intelligence. My core interests include backend development, modern web applications, computer vision, and machine learning.
 
 - 🎓 Computer Science student at **Universitas Muhammadiyah Sukabumi (UMMI)**
-- 💻 Building web applications with **PHP & Laravel**
+- 💻 Building web applications & IoT dashboards with **PHP & Laravel**
 - 👁️ Developing end-to-end **Computer Vision & Machine Learning** pipelines
 - 🎨 Passionate about clean architecture and thoughtful UI/UX
 - 🌱 Continuously learning and building real-world projects
@@ -64,7 +64,7 @@ I enjoy turning ideas into practical digital solutions through software engineer
 
 ### Tools & Workflow
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,figma" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,figma,arduino" alt="Development tools"/>
 </p>
 
 ---
@@ -94,25 +94,24 @@ Built a complete image processing and classification workflow ranging from class
 
 ---
 
-### ☕ Cafe Management System
+### 🔐 Smartlock Door — Web-Based Online Access & Monitoring System
 
-**A web-based cafe management application built with Laravel.**
+**An online smart door lock control and real-time monitoring system built with PHP.**
 
-Designed to streamline daily cafe operations through a centralized web platform.
+Designed to connect physical door access control with a centralized web dashboard for remote operation and activity tracking.
 
 | Feature | Description |
 | --- | --- |
-| Point of Sale | Manage customer orders and transactions |
-| Inventory | Track product stock and quantities |
-| Menu Management | Organize products and menu items |
-| Employee Management | Manage employee records and roles |
-| Sales Reports | Review daily and monthly transaction summaries |
+| Remote Lock Control | Unlock and manage door access online through a web interface |
+| Real-Time Monitoring | Monitor door status and access states directly from the dashboard |
+| Access Activity Logs | Record and review historical door usage and entry timestamps |
+| Web Integration | Lightweight PHP backend connecting hardware requests with web controls |
 
-**Tech:** Laravel · PHP · MySQL · Bootstrap · JavaScript
+**Tech:** PHP · MySQL · HTML/CSS · JavaScript · IoT Integration
 
 <p>
-  <a href="https://github.com/LifanXian/cafe-management">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View Cafe Management project"/>
+  <a href="https://github.com/LifanXian/Smartlock-Door">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="View Smartlock Door Project"/>
   </a>
 </p>
 
@@ -133,8 +132,8 @@ Designed to streamline daily cafe operations through a centralized web platform.
 
 ## 🎯 My 2026 Roadmap
 
-- [x] Build a Laravel-based Cafe Management System
-- [x] Develop an end-to-end Computer Vision pipeline (SIMUTEH)
+- [x] Build a web-based Smartlock Door monitoring system
+- [x] Develop an Android Malware Detection model & Computer Vision pipeline (SIMUTEH)
 - [ ] Build 5+ full-stack & AI-integrated projects
 - [ ] Contribute to open-source projects
 - [ ] Develop mobile applications with React Native
